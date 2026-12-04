@@ -1,0 +1,50 @@
+{
+  "name": "film-crew",
+  "version": "0.1.0",
+  "description": "AI short-film production crew: a director plus eight role agents (screenwriting, cinematography and lighting, production and character design, editing, sound, QC, prompt writing, rhythm) that turn a brief into scene cards and locked shot cards, then write production-grade prompts for AI video tools like Seedance and Cinema Studio with the bundled cinematic-video-prompt skill. Use for planning AI-generated short films or music videos, writing video-generation prompts, shot lists, multi-shot sequences, or fixing prompts whose output went wrong.",
+  "keywords": [
+    "ai video",
+    "video prompt",
+    "short film",
+    "music video",
+    "seedance",
+    "cinema studio",
+    "screenwriting",
+    "shot list",
+    "storyboard",
+    "film production"
+  ],
+  "author": "Rezkino",
+  "license": "MIT",
+  "skillInstructions": "For a full production pipeline (brief → Scene Card → Shot Cards → prompts → QC), follow the film-crew skill and its nine role agents. For a single standalone video prompt, use the cinematic-video-prompt skill directly.",
+  "interface": {
+    "displayName": "Film Crew",
+    "shortDescription": "AI short-film crew and video-prompt workshop",
+    "longDescription": "AI short-film production crew: a director plus eight role agents (screenwriting, cinematography and lighting, production and character design, editing, sound, QC, prompt writing, rhythm) that turn a brief into scene cards and locked shot cards, then write production-grade prompts for AI video tools like Seedance and Cinema Studio with the bundled cinematic-video-prompt skill. Use for planning AI-generated short films or music videos, writing video-generation prompts, shot lists, multi-shot sequences, or fixing prompts whose output went wrong.",
+    "developerName": "Local developer",
+    "websiteURL": "",
+    "iconUrl": "",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Turn my idea into a plan for a 30-second AI short film",
+      "Write a Seedance prompt for a scene I describe",
+      "Fix my video prompt, the model swapped the characters"
+    ],
+    "skillOverrides": {
+      "film-crew": {
+        "displayName": "Film Crew",
+        "description": "Run the full AI short-film pipeline: brief → Scene Card → locked Shot Cards → production-grade video prompts → QC"
+      },
+      "cinematic-video-prompt": {
+        "displayName": "Cinematic Video Prompt",
+        "description": "Write production-grade prompts for AI video tools (Seedance, Cinema Studio): single prompts, shot lists, multi-shot sequences, and fixing failed outputs"
+      }
+    }
+  },
+  "skills": "./skills/",
+  "agents": [
+    "./agents/"
+  ]
+}

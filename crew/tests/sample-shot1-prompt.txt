@@ -1,0 +1,33 @@
+SINGLE CONTINUOUS TAKE, 8.0 seconds, 16:9, 24 fps, real-time motion. No cuts of any kind. Not slow motion.
+
+NO MUSIC — CRITICAL. The entire video contains no music, no score, no melody, no instrumental sound, no singing. The video is silent of music because a separate music track will be added afterwards. Allowed sound: only a very faint, steady empty-hall room tone. No speech is audible, no subtitles.
+
+VISUAL IDEA: a grand, calm, wide view of a concert hall from behind the audience, where the whole orchestra plays in disciplined unison while a quiet political conversation happens in a VIP box in the upper-left corner.
+
+REFERENCES:
+- @im1 = the concert hall. USE FOR: architecture, stage, seating, materials, colour. Geography only; its framing is never reproduced.
+- @im2 = the conductor's baton. USE FOR: shape, length, colour only.
+- @im3 = the violinists. USE FOR: face, body, wardrobe, 100% match. Ignore sheet layout, grey background, pose, text.
+- @im4 = the violins. USE FOR: shape, wood colour and bows only.
+- @im5 = the two wind players. USE FOR: face, body, wardrobe, 100% match.
+- @im6 = flute-like instruments. USE FOR: shape and material only.
+- @im7 = the harpist. USE FOR: face, hair, body, wardrobe, 100% match.
+- @im8 = the very large harp. USE FOR: shape, size, strings, colour only.
+- @im9 = the audience. USE FOR: clothing and look of seated spectators only.
+- @im10 = the VIP box. USE FOR: look, position, railing only.
+- @im11 and @im12 = the two people in the VIP box, each matches its own reference 100%.
+NOT TAKEN from any reference: framing, camera angle, grey backdrop, text. DO NOT use any reference image as a video frame.
+
+FIRST FRAME: fully composed, everyone in position, baton raised mid-gesture. No empty establishing frame.
+
+CAMERA: high, behind and above the audience, wide 24 mm lens (about 74 degrees horizontal FOV).
+0.0-6.0 s: slow constant-speed lateral slide to the camera's right, about 1.5 metres total.
+6.0-8.0 s: the slide continues while a gentle crane rises about 0.4 metres. No zoom, no push-in, no speed ramp.
+
+COMPOSITION (left/right from the camera): 1 conductor at centre of stage, back to audience; 8 violinists in exactly two rows of 4, bows in perfect unison; 2 wind players right of the conductor; 1 harpist at the far right with the harp slightly angled; VIP box in upper-left with 2 people talking quietly, mouths moving, no words audible, never looking at camera; audience seated, still, listening, never looking at camera.
+
+MOTION RULE: all motion is regular and periodic, baton, bows and harp fingers share one steady tempo of about 2 strokes per second. No sudden tempo changes, no freezes.
+
+LOOK: ARRI Alexa 35 anamorphic, clean digital cinema image, natural muted colours, warm tungsten stage light 3200K, matte surfaces, natural skin. NOT a 3D render, NOT cartoon, NOT HDR.
+
+LOCKS: exactly 1 conductor, 8 violinists in 2 rows of 4, 2 wind players, 1 harpist, 2 VIP people; no extra instruments or people. No on-screen text. No lens flare. No CGI look, no morphing, no warping.

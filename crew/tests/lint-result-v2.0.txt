@@ -1,0 +1,2 @@
+LINT REPORT
+ - silent clip: consider 'nothing is spoken; everything written is direction' + 'Count of spoken words: zero'

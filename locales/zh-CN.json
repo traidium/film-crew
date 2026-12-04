@@ -1,0 +1,21 @@
+{
+  "displayName": "Film Crew",
+  "shortDescription": "AI 短片制作团队与视频提示词工坊",
+  "longDescription": "AI 短片制作团队：一名导演加八个角色代理（编剧、摄影与灯光、场景与角色设计、剪辑、声音、质检、提示词撰写、节奏），把创意简报变成场景卡和锁定的分镜卡，再通过内置的 cinematic-video-prompt 技能为 Seedance、Cinema Studio 等 AI 视频工具写出制作级提示词。适用于规划 AI 短片或音乐视频、编写视频生成提示词、分镜表、多镜头序列，或修复输出效果不佳的提示词。",
+  "developerName": "Local developer",
+  "tryPrompts": [
+    "把我的创意变成一部 30 秒 AI 短片的制作方案",
+    "帮我描述的场景写一条 Seedance 提示词",
+    "修复我的视频提示词，模型把角色搞混了"
+  ],
+  "skillOverrides": {
+    "film-crew": {
+      "displayName": "Film Crew",
+      "description": "运行完整的 AI 短片制作流程：从创意简报到场景卡、分镜卡，再到制作级视频提示词"
+    },
+    "cinematic-video-prompt": {
+      "displayName": "Cinematic Video Prompt",
+      "description": "为 Seedance、Cinema Studio 等 AI 视频工具撰写制作级提示词（单条提示词、分镜、多镜头序列、修复失败输出）"
+    }
+  }
+}
